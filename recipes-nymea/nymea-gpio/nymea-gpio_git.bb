@@ -14,10 +14,10 @@ LIC_FILES_CHKSUM = " \
 	file://LICENSE.GPL3;md5=1ebbd3e34237af26da5dc08a4e440464 \
 	"
 
-SRC_URI = "git://github.com/nymea/nymea-gpio.git;protocol=https;branch=master"
-# Release: 1.16.2
-SRCREV = "d6a4a60c940b2d127c1bb03cfbb0172618e5374b"
-PV = "1.16.2-git${SRCPV}"
+SRC_URI = "git://github.com/nymea/nymea-gpio.git;protocol=https;branch=experimental-silo"
+# Branch: experimental-silo
+SRCREV = "${AUTOREV}"
+PV = "1.14.3-git${SRCPV}"
 
 DEPENDS += " \
 	qtbase \

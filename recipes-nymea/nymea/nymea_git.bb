@@ -20,11 +20,11 @@ LIC_FILES_CHKSUM = " \
 	file://LICENSE.LGPL3;md5=3000208d539ec061b899bce1d9ce9404 \
 	"
 
-SRC_URI = "git://github.com/nymea/nymea.git;protocol=https;branch=master"
+SRC_URI = "git://github.com/nymea/nymea.git;protocol=https;branch=experimental-silo"
 SRC_URI += "file://init"
-# Release: 1.16.2
-SRCREV = "4b2c022fa0fca376a528c0b0fea7da574db179c8"
-PV = "1.16.2-git${SRCPV}"
+# Branch: experimental-silo
+SRCREV = "${AUTOREV}"
+PV = "1.14.3-git${SRCPV}"
 
 inherit qt6-qmake pkgconfig systemd update-rc.d
 

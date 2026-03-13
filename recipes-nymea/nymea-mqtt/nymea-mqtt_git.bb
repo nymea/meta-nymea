@@ -15,10 +15,10 @@ LIC_FILES_CHKSUM = " \
 	file://LICENSE.GPL3;md5=1ebbd3e34237af26da5dc08a4e440464 \
 	"
 
-SRC_URI = "git://github.com/nymea/nymea-mqtt.git;protocol=https;branch=master"
-# Release: 1.16.2
-SRCREV = "f45b1d8230fe3c469db61dd9cd0a9696e01f01a6"
-PV = "1.16.2-git${SRCPV}"
+SRC_URI = "git://github.com/nymea/nymea-mqtt.git;protocol=https;branch=experimental-silo"
+# Branch: experimental-silo
+SRCREV = "${AUTOREV}"
+PV = "1.14.3-git${SRCPV}"
 
 DEPENDS += "qtbase qtwebsockets openssl"
 BBCLASSEXTEND += "native"

@@ -17,10 +17,10 @@ LIC_FILES_CHKSUM = " \
 	file://LICENSE.LGPL3;md5=3000208d539ec061b899bce1d9ce9404 \
 	"
 
-SRC_URI = "git://github.com/nymea/nymea-remoteproxy.git;protocol=https;branch=master"
-# Release: 1.16.2
-SRCREV = "ab5a1a7bfc571d415734ebf697eb2a54713acbe3"
-PV = "1.16.2-git${SRCPV}"
+SRC_URI = "git://github.com/nymea/nymea-remoteproxy.git;protocol=https;branch=experimental-silo"
+# Branch: experimental-silo
+SRCREV = "${AUTOREV}"
+PV = "1.14.3-git${SRCPV}"
 
 PACKAGE_BEFORE_PN ?= ""
 

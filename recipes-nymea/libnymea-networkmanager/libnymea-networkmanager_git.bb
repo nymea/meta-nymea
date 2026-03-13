@@ -9,10 +9,10 @@ LIC_FILES_CHKSUM = " \
 	file://LICENSE.LGPL3;md5=3000208d539ec061b899bce1d9ce9404 \
 	"
 
-SRC_URI = "git://github.com/nymea/libnymea-networkmanager.git;protocol=https;branch=master"
-# Release: 1.16.2
-SRCREV = "d4e7bdaf2ca20ce5379a16c269a867ec6b9fb551"
-PV = "1.16.2-git${SRCPV}"
+SRC_URI = "git://github.com/nymea/libnymea-networkmanager.git;protocol=https;branch=experimental-silo"
+# Branch: experimental-silo
+SRCREV = "${AUTOREV}"
+PV = "1.14.3-git${SRCPV}"
 
 DEPENDS += "qtbase qtconnectivity"
 
